@@ -1,6 +1,8 @@
 # Financial ML modeling exercise
 
-This project was developed in February 2024 as a technical pre-assignment for a Quantitative Analyst position. It explores the application of machine learning regressors to predict one-month stock returns based on industry classification and 20 anonymized factors. While I ended up at an another internship that summer, this excercise provided a curious look into data-wrangling and rigorous validation processes required in quantitative finance
+This project was developed in February 2024 as a technical pre-assignment for a Quantitative Analyst position. It explores the application of machine learning regressors to predict one-month stock returns based on industry classification and 20 anonymized factors. While I ended up at an another internship that summer, this excercise provided a curious look into data-wrangling and rigorous validation processes required in quantitative finance.
+
+The ![pdf version of the report](<Podlozny - Modeling Exercise 2024.pdf?raw=true>) is linked here and can also be found in the repo along with the original Jupyter notebook and raw data.
 
 ### Technical Methodology
 The core of this project is a Walk-Forward Backtest, designed to simulate real-world trading conditions and prevent data leakage:
